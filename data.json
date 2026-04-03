@@ -1,0 +1,17 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "name": "Admin",
+            "email": "rohitha7123@gmail.com",
+            "role": "Admin"
+        },
+        {
+            "id": 2,
+            "name": "Viewer",
+            "email": "siri7@gmail.com",
+            "role": "Viewer"
+        }
+    ],
+    "transactions": []
+}
